@@ -29,14 +29,16 @@ An ad hoc PostMan / cURL script is here provided with the steps needed for the e
 #### Query types
 Obtain a list of all the created types
 
-`curl --location 'https://api.europe-west1.gcp.commercetools.com/<######>/types' \`
-`--header 'Content-Type: application/json' \`
-`--header 'Authorization: Bearer <#####>' \`
-`--data ''`
-
+```
+curl --location 'https://api.europe-west1.gcp.commercetools.com/<######>/types' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: Bearer <#####>' \
+--data ''
+```
 
 Response:
 
+```
 {
     "limit": 20,
     "offset": 0,
@@ -98,11 +100,11 @@ Response:
         }
     ]
 }
+```
 
 
+#### Get Type by id
 
-Get Type by id
---------------
 curl --location 'https://api.europe-west1.gcp.commercetools.com/brunasti-at-and/types/332d2955-cc2c-4b7a-b0a6-f1e5150ac46e' \
 --header 'Content-Type: application/json' \
 --header 'Authorization: Bearer QkG8mdrdf8m0SzlhxiMs9yVx1WPY7_Sr' \
