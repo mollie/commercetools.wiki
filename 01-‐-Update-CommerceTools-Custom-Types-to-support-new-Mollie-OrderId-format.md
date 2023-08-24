@@ -1,3 +1,5 @@
+# Context
+
 Mollie orderId format changed from  *^ord_[A-Za-z0-9_-]+$*
 to 
 *^ord_1.[A-Za-z0-9_-]+$* 
@@ -24,11 +26,14 @@ If you have already installed a previous version of the Mollie-CommerceTools int
 An ad hoc set of cURL call are here provided with the steps needed for the execution.
 
 
+# Change data
+
+This patch is to be applied to upgrade installations done before August 2023 based on the most up-to-date release of the Mollie-CommerceTools integration. 
 
 
-## Defining your environment parameters
+# Defining your environment parameters
 
-### CommerceTools project
+## CommerceTools project
 
 You need first to identify the name of your CommerceTools project, which is part of the URL of your CommerceTools home and dashboard of the Merchant Center.
 
@@ -46,14 +51,14 @@ Replace this value in all the following cURL calls where you find <COMMERCETOOLS
 
 
 
-### Obtain access token
+## Obtain access token
 
 Obtain the access token for your environment and replace it in all the following cURL calls where you find <ACCESS_TOKEN>.
 
 
-## Steps
+# Steps
 
-### Query types
+## Query types
 Obtain a list of all the created types
 
 ```
@@ -126,7 +131,7 @@ Replace this value (in our example *332d2955-cc2c-4b7a-b0a6-f1e5150ac46e*)  in a
 
 
 
-### Get Type by id
+## Get Type by id
 
 ```
 curl --location 'https://api.europe-west1.gcp.commercetools.com/<COMMERCETOOLS_PROJECT>/types/<CUSTOMER_TYPE_ID>' \
@@ -188,7 +193,7 @@ curl --location 'https://api.europe-west1.gcp.commercetools.com/<COMMERCETOOLS_P
 In this response you will see that there is no field *mollieOrderId*
 
 
-### AddFieldDefinition - mollieOrderId
+## AddFieldDefinition - mollieOrderId
 
 Now you can execute the command to create the new custom type field *mollieOrderId*
 
