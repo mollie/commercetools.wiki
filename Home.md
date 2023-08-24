@@ -10,7 +10,9 @@ Welcome to the Wiki page of the Mollie CommerceTools® integration. Here you can
 -->
 
 ## Configuration
+<!--
 [Plugin Configuration](https://github.com/mollie/magento2/wiki/Configure-the-extension)
+-->
 
 <!--
 ## PWA integration
