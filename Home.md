@@ -3,6 +3,8 @@ Welcome to the Wiki page of the Mollie CommerceTools® integration. Here you can
 
 ## Installation & Update
 
+[01 ‐ Update CommerceTools Custom Types to support new Mollie OrderId format](https://github.com/mollie/commercetools/wiki/01-%E2%80%90-Update-CommerceTools-Custom-Types-to-support-new-Mollie-OrderId-format)
+
 <!--
 [Install Mollie using Composer](https://github.com/mollie/magento2/wiki/Installation-using-Composer)
 [Update Mollie using Composer](https://github.com/mollie/magento2/wiki/Update-through-Composer)
