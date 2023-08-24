@@ -20,19 +20,34 @@ An ad hoc PostMan / cURL script is here provided with the steps needed for the e
 
 ## Steps
 
-### PostMan
+### Defining your environment parameters
 
-### cURL
+#### <COMMERCETOOLS_PROJECT>
+You need first to identify the name of your CommerceTools project, which is part of the URL of your CommerceTools home and dashboard of the Merchant Center.
 
-#### Obtain access token
+If you access to this URL: 
 
-#### Query types
+https://mc.europe-west1.gcp.commercetools.com
+
+and then login, you will get an URL of this kind:
+
+https://mc.europe-west1.gcp.commercetools.com/<COMMERCETOOLS_PROJECT>/welcome
+
+The part here indicated with "<COMMERCETOOLS_PROJECT>" is the name of your project.
+
+
+### Obtain access token
+
+Obtain the access token for your environment and replace it in all the following cURL calls where you find <ACCESS_TOKEN>.
+
+
+### Query types
 Obtain a list of all the created types
 
 ```
-curl --location 'https://api.europe-west1.gcp.commercetools.com/<######>/types' \
+curl --location 'https://api.europe-west1.gcp.commercetools.com/<COMMERCETOOLS_PROJECT>/types' \
 --header 'Content-Type: application/json' \
---header 'Authorization: Bearer <#####>' \
+--header 'Authorization: Bearer <ACCESS_TOKEN>' \
 --data ''
 ```
 
@@ -105,11 +120,15 @@ Response:
 
 #### Get Type by id
 
+```
 curl --location 'https://api.europe-west1.gcp.commercetools.com/brunasti-at-and/types/332d2955-cc2c-4b7a-b0a6-f1e5150ac46e' \
 --header 'Content-Type: application/json' \
 --header 'Authorization: Bearer QkG8mdrdf8m0SzlhxiMs9yVx1WPY7_Sr' \
 --data ''
+```
 
+
+```
 {
     "id": "332d2955-cc2c-4b7a-b0a6-f1e5150ac46e",
     "version": 2,
@@ -167,10 +186,14 @@ curl --location 'https://api.europe-west1.gcp.commercetools.com/brunasti-at-and/
         }
     ]
 }
+```
 
 
-AddFieldDefinition - mollieOrderId
-----------------------------------
+
+#### AddFieldDefinition - mollieOrderId
+
+
+```
 curl --location 'https://api.europe-west1.gcp.commercetools.com/brunasti-at-and/types/332d2955-cc2c-4b7a-b0a6-f1e5150ac46e' \
 --header 'Content-Type: application/json' \
 --header 'Authorization: Bearer QkG8mdrdf8m0SzlhxiMs9yVx1WPY7_Sr' \
@@ -193,8 +216,10 @@ curl --location 'https://api.europe-west1.gcp.commercetools.com/brunasti-at-and/
           }
     ]
 }'
+```
 
 
+```
 {
     "id": "332d2955-cc2c-4b7a-b0a6-f1e5150ac46e",
     "version": 3,
@@ -263,6 +288,8 @@ curl --location 'https://api.europe-west1.gcp.commercetools.com/brunasti-at-and/
         }
     ]
 }
+```
+
 
 
 
