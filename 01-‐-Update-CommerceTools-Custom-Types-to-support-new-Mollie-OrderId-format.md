@@ -28,7 +28,7 @@ An ad hoc set of cURL call are here provided with the steps needed for the execu
 
 ## Defining your environment parameters
 
-### <COMMERCETOOLS_PROJECT>
+### CommerceTools project
 
 You need first to identify the name of your CommerceTools project, which is part of the URL of your CommerceTools home and dashboard of the Merchant Center.
 
@@ -129,9 +129,9 @@ Replace this value (in our example *332d2955-cc2c-4b7a-b0a6-f1e5150ac46e*)  in a
 ### Get Type by id
 
 ```
-curl --location 'https://api.europe-west1.gcp.commercetools.com/brunasti-at-and/types/<CUSTOMER_TYPE_ID>' \
+curl --location 'https://api.europe-west1.gcp.commercetools.com/<COMMERCETOOLS_PROJECT>/types/<CUSTOMER_TYPE_ID>' \
 --header 'Content-Type: application/json' \
---header 'Authorization: Bearer QkG8mdrdf8m0SzlhxiMs9yVx1WPY7_Sr' \
+--header 'Authorization: Bearer <ACCESS_TOKEN>' \
 --data ''
 ```
 
@@ -193,9 +193,9 @@ In this response you will see that there is no field *mollieOrderId*
 Now you can execute the command to create the new custom type field *mollieOrderId*
 
 ```
-curl --location 'https://api.europe-west1.gcp.commercetools.com/brunasti-at-and/types/<CUSTOMER_TYPE_ID>' \
+curl --location 'https://api.europe-west1.gcp.commercetools.com/<COMMERCETOOLS_PROJECT>/types/<CUSTOMER_TYPE_ID>' \
 --header 'Content-Type: application/json' \
---header 'Authorization: Bearer QkG8mdrdf8m0SzlhxiMs9yVx1WPY7_Sr' \
+--header 'Authorization: Bearer <ACCESS_TOKEN>' \
 --data '{
     "version": 2,
     "actions": [
