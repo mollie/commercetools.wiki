@@ -23,6 +23,7 @@ An ad hoc PostMan / cURL script is here provided with the steps needed for the e
 ### Defining your environment parameters
 
 #### <COMMERCETOOLS_PROJECT>
+
 You need first to identify the name of your CommerceTools project, which is part of the URL of your CommerceTools home and dashboard of the Merchant Center.
 
 If you access to this URL: 
@@ -35,10 +36,14 @@ https://mc.europe-west1.gcp.commercetools.com/<COMMERCETOOLS_PROJECT>/welcome
 
 The part here indicated with "<COMMERCETOOLS_PROJECT>" is the name of your project.
 
+Replace this value in all the following cURL calls where you find <COMMERCETOOLS_PROJECT>.
+
+
 
 ### Obtain access token
 
 Obtain the access token for your environment and replace it in all the following cURL calls where you find <ACCESS_TOKEN>.
+
 
 
 ### Query types
@@ -116,6 +121,14 @@ Response:
     ]
 }
 ```
+
+From the response of the above call we need to get the id of the type with the key = ct-mollie-integration-payment-type .
+
+In our above example that id is:
+```
+"id": "332d2955-cc2c-4b7a-b0a6-f1e5150ac46e"
+```
+
 
 
 #### Get Type by id
